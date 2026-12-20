@@ -327,11 +327,3 @@ cc_prebuilt_binary {
 	relative_install_path: "hw",
 	soc_specific: true,
 }
-
-prebuilt_etc {
-    name: "privapp-permissions-dolby",
-    src: "permissions/privapp-permissions-dolby.xml",
-    sub_dir: "permissions",
-    system_ext_specific: true,
-    filename_from_src: true,
-}
