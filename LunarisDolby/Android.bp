@@ -34,10 +34,14 @@ android_app {
         "kotlinx-coroutines-core",
     ],
 
-        required: [
+    required: [
         "preinstalled-packages-platform-dolby.xml",
         "privapp-permissions-dolby.xml",
     ],
+
+    optimize: {
+        enabled: true,
+    },
 }
 
 prebuilt_etc {
